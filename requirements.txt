@@ -86,7 +86,7 @@ protobuf==7.36.2
     # via
     #   streamlit
     #   yfinance
-pyarrow==26.0.0
+pyarrow==26.0.1
     # via streamlit
 pycparser==3.11 ; implementation_name != 'PyPy'
     # via cffi
@@ -112,7 +112,7 @@ rpds-py==2026.9.1
     #   referencing
 six==1.17.0
     # via python-dateutil
-soupsieve==3.0.4
+soupsieve==4.1.6
     # via beautifulsoup4
 starlette==1.9.0
     # via
